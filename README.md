@@ -64,3 +64,5 @@ Running `python -m reconharness.cli evaluate` against the included 120-invoice s
 - GitHub Actions runs `pytest` and `evaluate` on push; the Docker config is included but was not run on a remote deployment yet.
 - Without an LLM key configured, explanations come from rule-based templates (intentionally transparent rather than hidden behind a mock).
 
+##Thank You
+
