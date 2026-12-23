@@ -1,0 +1,1001 @@
+[
+  {
+    "grn_number": "GRN-2026-0001",
+    "po_number": "PO-2026-0001",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0002",
+    "po_number": "PO-2026-0002",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-16",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0003",
+    "po_number": "PO-2026-0003",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0004",
+    "po_number": "PO-2026-0004",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-19",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0005",
+    "po_number": "PO-2026-0005",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0006",
+    "po_number": "PO-2026-0006",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0007",
+    "po_number": "PO-2026-0007",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-08",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0008",
+    "po_number": "PO-2026-0008",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-18",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0009",
+    "po_number": "PO-2026-0009",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-15",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0010",
+    "po_number": "PO-2026-0010",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-26",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0011",
+    "po_number": "PO-2026-0011",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0012",
+    "po_number": "PO-2026-0012",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-10-30",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0013",
+    "po_number": "PO-2026-0013",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0014",
+    "po_number": "PO-2026-0014",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-05",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0015",
+    "po_number": "PO-2026-0015",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0016",
+    "po_number": "PO-2026-0016",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-01",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0017",
+    "po_number": "PO-2026-0017",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-12",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0018",
+    "po_number": "PO-2026-0018",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0019",
+    "po_number": "PO-2026-0019",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0020",
+    "po_number": "PO-2026-0020",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-18",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0021",
+    "po_number": "PO-2026-0021",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-04",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0022",
+    "po_number": "PO-2026-0022",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-01",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0023",
+    "po_number": "PO-2026-0023",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-09",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0024",
+    "po_number": "PO-2026-0024",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-11",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0025",
+    "po_number": "PO-2026-0025",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-19",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0026",
+    "po_number": "PO-2026-0026",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-22",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0027",
+    "po_number": "PO-2026-0027",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0028",
+    "po_number": "PO-2026-0028",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0029",
+    "po_number": "PO-2026-0029",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-26",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0030",
+    "po_number": "PO-2026-0030",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-22",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0031",
+    "po_number": "PO-2026-0031",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-10-30",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0032",
+    "po_number": "PO-2026-0032",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-25",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0033",
+    "po_number": "PO-2026-0033",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-17",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0034",
+    "po_number": "PO-2026-0034",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-19",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0035",
+    "po_number": "PO-2026-0035",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-18",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0036",
+    "po_number": "PO-2026-0036",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0037",
+    "po_number": "PO-2026-0037",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-02",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0038",
+    "po_number": "PO-2026-0038",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0039",
+    "po_number": "PO-2026-0039",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0040",
+    "po_number": "PO-2026-0040",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-22",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0041",
+    "po_number": "PO-2026-0041",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-12",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0042",
+    "po_number": "PO-2026-0042",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-11",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0043",
+    "po_number": "PO-2026-0043",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-07",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0044",
+    "po_number": "PO-2026-0044",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0045",
+    "po_number": "PO-2026-0045",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0046",
+    "po_number": "PO-2026-0046",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0047",
+    "po_number": "PO-2026-0047",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-10-30",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0048",
+    "po_number": "PO-2026-0048",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0049",
+    "po_number": "PO-2026-0049",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0050",
+    "po_number": "PO-2026-0050",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0051",
+    "po_number": "PO-2026-0051",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-05",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0052",
+    "po_number": "PO-2026-0052",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0053",
+    "po_number": "PO-2026-0053",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-17",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0054",
+    "po_number": "PO-2026-0054",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-04",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0055",
+    "po_number": "PO-2026-0055",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0056",
+    "po_number": "PO-2026-0056",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-07",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0057",
+    "po_number": "PO-2026-0057",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0058",
+    "po_number": "PO-2026-0058",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-06",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0059",
+    "po_number": "PO-2026-0059",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-17",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0060",
+    "po_number": "PO-2026-0060",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-26",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0061",
+    "po_number": "PO-2026-0061",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-04",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0062",
+    "po_number": "PO-2026-0062",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-21",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0063",
+    "po_number": "PO-2026-0063",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-17",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0064",
+    "po_number": "PO-2026-0064",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-05",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0065",
+    "po_number": "PO-2026-0065",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-19",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0066",
+    "po_number": "PO-2026-0066",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0067",
+    "po_number": "PO-2026-0067",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0068",
+    "po_number": "PO-2026-0068",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-08",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0069",
+    "po_number": "PO-2026-0069",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0070",
+    "po_number": "PO-2026-0070",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0071-B",
+    "po_number": "PO-2026-0071",
+    "received_qty": "12.5000",
+    "accepted_qty": "12.5000",
+    "grn_date": "2026-11-01",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0071-A",
+    "po_number": "PO-2026-0071",
+    "received_qty": "12.5000",
+    "accepted_qty": "12.5000",
+    "grn_date": "2026-11-01",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0072-B",
+    "po_number": "PO-2026-0072",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0072-A",
+    "po_number": "PO-2026-0072",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0073",
+    "po_number": "PO-2026-0073",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-16",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0074",
+    "po_number": "PO-2026-0074",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-26",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0075",
+    "po_number": "PO-2026-0075",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-06",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0076",
+    "po_number": "PO-2026-0076",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0077",
+    "po_number": "PO-2026-0077",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-10",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0078",
+    "po_number": "PO-2026-0078",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-13",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0079",
+    "po_number": "PO-2026-0079",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-06",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0080",
+    "po_number": "PO-2026-0080",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-05",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0081",
+    "po_number": "PO-2026-0081",
+    "received_qty": "50.0000",
+    "accepted_qty": "45.0000",
+    "grn_date": "2026-11-02",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0082",
+    "po_number": "PO-2026-0082",
+    "received_qty": "40.0000",
+    "accepted_qty": "35.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0083",
+    "po_number": "PO-2026-0083",
+    "received_qty": "40.0000",
+    "accepted_qty": "35.0000",
+    "grn_date": "2026-11-01",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0084",
+    "po_number": "PO-2026-0084",
+    "received_qty": "20.0000",
+    "accepted_qty": "15.0000",
+    "grn_date": "2026-11-06",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0085",
+    "po_number": "PO-2026-0085",
+    "received_qty": "25.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-14",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0086",
+    "po_number": "PO-2026-0086",
+    "received_qty": "10.0000",
+    "accepted_qty": "5.0000",
+    "grn_date": "2026-11-04",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0096",
+    "po_number": "PO-2026-0096",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-08",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0097",
+    "po_number": "PO-2026-0097",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-04",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0098",
+    "po_number": "PO-2026-0098",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0099",
+    "po_number": "PO-2026-0099",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0100",
+    "po_number": "PO-2026-0100",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-22",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0101",
+    "po_number": "PO-2026-0101",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-02",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0102",
+    "po_number": "PO-2026-0102",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-09",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0103",
+    "po_number": "PO-2026-0103",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-16",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0104",
+    "po_number": "PO-2026-0104",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-10-30",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0105",
+    "po_number": "PO-2026-0105",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-08",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0106",
+    "po_number": "PO-2026-0106",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-20",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0107",
+    "po_number": "PO-2026-0107",
+    "received_qty": "20.0000",
+    "accepted_qty": "20.0000",
+    "grn_date": "2026-11-15",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0108",
+    "po_number": "PO-2026-0108",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-03",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0109",
+    "po_number": "PO-2026-0109",
+    "received_qty": "100.0000",
+    "accepted_qty": "100.0000",
+    "grn_date": "2026-11-24",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0110",
+    "po_number": "PO-2026-0110",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-10-29",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0111",
+    "po_number": "PO-2026-0111",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-05",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0112",
+    "po_number": "PO-2026-0112",
+    "received_qty": "10.0000",
+    "accepted_qty": "10.0000",
+    "grn_date": "2026-11-26",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0113",
+    "po_number": "PO-2026-0113",
+    "received_qty": "50.0000",
+    "accepted_qty": "50.0000",
+    "grn_date": "2026-11-08",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0114",
+    "po_number": "PO-2026-0114",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-07",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0115",
+    "po_number": "PO-2026-0115",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-10-31",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0116",
+    "po_number": "PO-2026-0116",
+    "received_qty": "40.0000",
+    "accepted_qty": "40.0000",
+    "grn_date": "2026-11-07",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0117",
+    "po_number": "PO-2026-0117",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-02",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  },
+  {
+    "grn_number": "GRN-2026-0120",
+    "po_number": "PO-2026-0120",
+    "received_qty": "25.0000",
+    "accepted_qty": "25.0000",
+    "grn_date": "2026-11-23",
+    "warehouse": "MAIN-WH",
+    "remarks": ""
+  }
+]

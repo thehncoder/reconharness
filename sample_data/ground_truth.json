@@ -1,0 +1,220 @@
+{
+  "INV-REC-0001": [],
+  "INV-REC-0002": [],
+  "INV-REC-0003": [],
+  "INV-REC-0004": [],
+  "INV-REC-0005": [],
+  "INV-REC-0006": [],
+  "INV-REC-0007": [],
+  "INV-REC-0008": [],
+  "INV-REC-0009": [],
+  "INV-REC-0010": [],
+  "INV-REC-0011": [],
+  "INV-REC-0012": [],
+  "INV-REC-0013": [],
+  "INV-REC-0014": [],
+  "INV-REC-0015": [],
+  "INV-REC-0016": [],
+  "INV-REC-0017": [],
+  "INV-REC-0018": [],
+  "INV-REC-0019": [],
+  "INV-REC-0020": [],
+  "INV-REC-0021": [],
+  "INV-REC-0022": [],
+  "INV-REC-0023": [],
+  "INV-REC-0024": [],
+  "INV-REC-0025": [],
+  "INV-REC-0026": [],
+  "INV-REC-0027": [],
+  "INV-REC-0028": [],
+  "INV-REC-0029": [],
+  "INV-REC-0030": [],
+  "INV-REC-0031": [],
+  "INV-REC-0032": [],
+  "INV-REC-0033": [],
+  "INV-REC-0034": [],
+  "INV-REC-0035": [],
+  "INV-REC-0036": [],
+  "INV-REC-0037": [],
+  "INV-REC-0038": [],
+  "INV-REC-0039": [],
+  "INV-REC-0040": [],
+  "INV-REC-0041": [],
+  "INV-REC-0042": [],
+  "INV-REC-0043": [],
+  "INV-REC-0044": [],
+  "INV-REC-0045": [],
+  "INV-REC-0046": [],
+  "INV-REC-0047": [],
+  "INV-REC-0048": [],
+  "INV-REC-0049": [],
+  "INV-REC-0050": [],
+  "INV-REC-0051": [],
+  "INV-REC-0052": [],
+  "INV-REC-0053": [],
+  "INV-REC-0054": [],
+  "INV-REC-0055": [],
+  "INV-REC-0056": [],
+  "INV-REC-0057": [],
+  "INV-REC-0058": [],
+  "INV-REC-0059": [],
+  "INV-REC-0060": [],
+  "INV-REC-0061": [],
+  "INV-REC-0062": [],
+  "INV-REC-0063": [],
+  "INV-REC-0064": [],
+  "INV-REC-0065": [],
+  "INV-REC-0066": [],
+  "INV-REC-0067": [],
+  "INV-REC-0068": [],
+  "INV-REC-0069": [],
+  "INV-REC-0070": [],
+  "INV-REC-0071": [],
+  "INV-REC-0072": [],
+  "INV-REC-0073": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0074": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0075": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0076": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0077": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0078": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0079": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0080": [
+    "PRICE_VARIANCE"
+  ],
+  "INV-REC-0081": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0082": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0083": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0084": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0085": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0086": [
+    "QTY_VARIANCE"
+  ],
+  "INV-REC-0087": [
+    "MISSING_GRN"
+  ],
+  "INV-REC-0088": [
+    "MISSING_GRN"
+  ],
+  "INV-REC-0089": [
+    "MISSING_GRN"
+  ],
+  "INV-REC-0090": [
+    "MISSING_GRN"
+  ],
+  "INV-REC-0091": [
+    "MISSING_GRN"
+  ],
+  "INV-REC-0092": [
+    "MISSING_PO"
+  ],
+  "INV-REC-0093": [
+    "MISSING_PO"
+  ],
+  "INV-REC-0094": [
+    "MISSING_PO"
+  ],
+  "INV-REC-0095": [
+    "MISSING_PO"
+  ],
+  "INV-REC-0096": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0097": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0098": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0099": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0100": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0101": [
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0102": [
+    "GSTR2B_MISMATCH"
+  ],
+  "INV-REC-0103": [
+    "GSTR2B_MISMATCH"
+  ],
+  "INV-REC-0104": [
+    "GSTR2B_MISMATCH"
+  ],
+  "INV-REC-0105": [
+    "GSTR2B_MISMATCH"
+  ],
+  "INV-REC-0106": [
+    "TAX_TYPE_MISMATCH"
+  ],
+  "INV-REC-0107": [
+    "TAX_TYPE_MISMATCH"
+  ],
+  "INV-REC-0108": [
+    "TAX_TYPE_MISMATCH"
+  ],
+  "INV-REC-0109": [
+    "TAX_TYPE_MISMATCH"
+  ],
+  "INV-REC-0110": [
+    "GST_RATE_MISMATCH"
+  ],
+  "INV-REC-0111": [
+    "GST_RATE_MISMATCH"
+  ],
+  "INV-REC-0112": [
+    "GST_RATE_MISMATCH"
+  ],
+  "INV-REC-0113": [
+    "TAX_CALC_ERROR"
+  ],
+  "INV-REC-0114": [
+    "TAX_CALC_ERROR"
+  ],
+  "INV-REC-0115": [
+    "TAX_CALC_ERROR"
+  ],
+  "INV-REC-0116": [
+    "INVALID_GSTIN",
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0117": [
+    "INVALID_GSTIN",
+    "MISSING_IN_GSTR2B"
+  ],
+  "INV-REC-0118": [
+    "DUPLICATE_INVOICE"
+  ],
+  "INV-REC-0119": [
+    "DUPLICATE_INVOICE"
+  ],
+  "INV-REC-0120": [
+    "PRICE_VARIANCE"
+  ]
+}

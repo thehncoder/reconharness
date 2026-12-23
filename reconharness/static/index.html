@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReconHarness — 3-Way AP &amp; GST Reconciliation Console</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>ReconHarness</h1>
+      <p class="subtitle">Deterministic 3-Way AP (PO + GRN + Invoice) &amp; GSTR-2B Reconciliation Console</p>
+    </div>
+    <div class="topbar-actions">
+      <span id="audit-badge" class="badge badge-neutral">Audit: Checking…</span>
+      <button id="btn-load-demo" class="btn btn-primary" type="button">Load Demo (120 Invoices)</button>
+      <button id="btn-verify-audit" class="btn btn-secondary" type="button">Verify Audit Chain</button>
+      <a class="btn btn-secondary" href="/api/export/excel">Export Excel (.xlsx)</a>
+      <a class="btn btn-secondary" href="/api/export/webhooks" target="_blank" rel="noopener">Webhooks JSON</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="status-banner" class="banner hidden" role="status"></div>
+
+    <section class="kpi-grid" aria-label="Portfolio KPIs">
+      <div class="kpi-card">
+        <span class="kpi-label">Total Invoices</span>
+        <span id="kpi-total" class="kpi-value">0</span>
+        <span id="kpi-split" class="kpi-sub">0 matched · 0 exceptions</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Auto-Match Rate</span>
+        <span id="kpi-rate" class="kpi-value">0.00%</span>
+        <span class="kpi-sub">3-Way + GSTR-2B clean</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Total Invoice Value</span>
+        <span id="kpi-value" class="kpi-value">₹0.00</span>
+        <span id="kpi-tax" class="kpi-sub">GST: ₹0.00</span>
+      </div>
+      <div class="kpi-card kpi-risk">
+        <span class="kpi-label">Amount at Risk</span>
+        <span id="kpi-risk" class="kpi-value">₹0.00</span>
+        <span class="kpi-sub">Held pending resolution</span>
+      </div>
+      <div class="kpi-card kpi-warn">
+        <span class="kpi-label">ITC at Risk</span>
+        <span id="kpi-itc" class="kpi-value">₹0.00</span>
+        <span class="kpi-sub">Blocked / missing in 2B</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Exception Breakdown</h2>
+        <span class="hint">Click a filter below to inspect specific discrepancies</span>
+      </div>
+      <div id="exception-bars" class="bars"></div>
+    </section>
+
+    <section class="workspace">
+      <div class="card table-panel">
+        <div class="card-head">
+          <h2>Reconciliation Queue</h2>
+          <div class="filters">
+            <input id="filter-search" type="search" placeholder="Search invoice, vendor, PO, GSTIN…">
+            <select id="filter-match">
+              <option value="">All Matches</option>
+              <option value="EXCEPTION" selected>Exceptions Only</option>
+              <option value="MATCHED">Matched Only</option>
+            </select>
+            <select id="filter-code">
+              <option value="">All Exception Codes</option>
+              <option value="INVALID_GSTIN">INVALID_GSTIN</option>
+              <option value="DUPLICATE_INVOICE">DUPLICATE_INVOICE</option>
+              <option value="MISSING_PO">MISSING_PO</option>
+              <option value="MISSING_GRN">MISSING_GRN</option>
+              <option value="TAX_TYPE_MISMATCH">TAX_TYPE_MISMATCH</option>
+              <option value="TAX_CALC_ERROR">TAX_CALC_ERROR</option>
+              <option value="GST_RATE_MISMATCH">GST_RATE_MISMATCH</option>
+              <option value="PRICE_VARIANCE">PRICE_VARIANCE</option>
+              <option value="QTY_VARIANCE">QTY_VARIANCE</option>
+              <option value="MISSING_IN_GSTR2B">MISSING_IN_GSTR2B</option>
+              <option value="GSTR2B_MISMATCH">GSTR2B_MISMATCH</option>
+            </select>
+            <select id="filter-review">
+              <option value="">All Review States</option>
+              <option value="PENDING_REVIEW">PENDING_REVIEW</option>
+              <option value="HOLD_DISPUTE">HOLD_DISPUTE</option>
+              <option value="APPROVED_WITH_OVERRIDE">APPROVED_WITH_OVERRIDE</option>
+              <option value="REJECTED">REJECTED</option>
+              <option value="AUTO_CLEARED">AUTO_CLEARED</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Invoice</th>
+                <th>Vendor</th>
+                <th>Exceptions</th>
+                <th class="num">Total (₹)</th>
+                <th class="num">At Risk (₹)</th>
+                <th>ITC</th>
+                <th>Review</th>
+              </tr>
+            </thead>
+            <tbody id="results-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <aside id="detail-panel" class="card detail-panel">
+        <h2>Invoice Inspector</h2>
+        <p class="muted">Select any invoice row to inspect its 3-way comparison, run the bounded read-only AI explanation harness, and record a maker-checker decision.</p>
+      </aside>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Tamper-Evident Audit Chain</h2>
+        <span id="audit-head" class="mono muted"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table compact">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Timestamp</th>
+              <th>Event</th>
+              <th>Entity</th>
+              <th>Actor</th>
+              <th>Record Hash (SHA-256)</th>
+            </tr>
+          </thead>
+          <tbody id="audit-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

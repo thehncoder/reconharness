@@ -1,0 +1,15 @@
+services:
+  reconharness:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      RECON_DB_PATH: /app/data/reconharness.db
+      RECON_LLM_BASE_URL: ${RECON_LLM_BASE_URL:-}
+      RECON_LLM_API_KEY: ${RECON_LLM_API_KEY:-}
+      RECON_LLM_MODEL: ${RECON_LLM_MODEL:-gpt-4o-mini}
+    volumes:
+      - recon_data:/app/data
+
+volumes:
+  recon_data:
